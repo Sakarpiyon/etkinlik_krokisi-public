@@ -1,0 +1,7 @@
+{
+  "name": "Indoor Nav Admin & Simulator",
+  "description": "A comprehensive tool for fair managers to upload floor plans, firm lists, and define indoor navigation paths for offline-first mobile apps.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
